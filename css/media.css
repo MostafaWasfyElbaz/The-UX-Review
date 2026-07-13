@@ -1,0 +1,128 @@
+/* sm */
+@media screen and (min-width: 640px) {
+}
+
+/* md */
+@media screen and (min-width: 768px) {
+}
+
+/* lg */
+@media screen and (max-width: 1024px) {
+  .latest-articals-container {
+    flex-direction: column;
+    width: 90%;
+  }
+  .artical-info-options {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+  }
+  .artical-card {
+    flex-direction: column;
+  }
+  .artical-info-header {
+    font-size: 16px;
+    font-weight: 700;
+  }
+  .artical-info-description {
+    font-size: 16px;
+  }
+  .artical-badge {
+    display: none;
+  }
+  .artical-text {
+    font-size: 24px;
+  }
+  .artical-options {
+    width: 100%;
+  }
+  .artical-options {
+    position: static;
+  }
+  .authors-header h2 {
+    font-size: 36px;
+  }
+  .authors-header p {
+    font-size: 18px;
+  }
+  .authors-cards {
+    display: flex;
+    flex-direction: column;
+  }
+  .author-card {
+    width: 100%;
+  }
+  .container {
+    width: 90%;
+  }
+  .rebellion-content {
+    flex-direction: column;
+  }
+  .rebellion-review {
+    width: 100%;
+  }
+  .rebellion-benefits {
+    width: 100%;
+    padding: 0;
+  }
+  .logo-text {
+    font-size: 26px;
+  }
+  .footer-flex {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 60px;
+  }
+  .foot-review {
+    width: 100%;
+  }
+  .foot-categories {
+    width: 100%;
+  }
+  .foot-newsteller {
+    width: 100%;
+  }
+  .hero-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    width: 90%;
+  }
+  .content {
+    width: 100%;
+  }
+  .image {
+    width: 100%;
+  }
+  .decore-image {
+    transform: rotate(0deg);
+    width: 100%;
+    height: 400px;
+  }
+}
+
+/* xlg */
+@media screen and (max-width: 1280px) {
+  .nav-container {
+    width: 95%;
+  }
+  .subscribe {
+    display: none;
+  }
+  .links {
+    display: none;
+  }
+  .menu {
+    /* display: flex; */
+    flex-direction: column;
+    position: fixed;
+    gap: 20px;
+  }
+  .nav-menu {
+    display: block;
+  }
+}
+
+/* 2xlg */
+@media screen and (min-width: 1536px) {
+}
